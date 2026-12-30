@@ -23,7 +23,7 @@
   <a href="https://mini-doraemon.vercel.app" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
-  <a href="https://drive.google.com/file/d/12pwGnv_qEU2b9aNV33PAMGq4LasIMv5g/view?usp=sharing" target="_blank"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
+  <a href="https://drive.google.com/file/d/1g9MsdBVC9lMfiUFBJOUMob8cstIQ7l_9/view?usp=sharing" target="_blank"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
   <a href="mailto:riteshthorve001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
